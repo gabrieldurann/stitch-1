@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "background": "#fcf9f4",
+              "surface-dim": "#dcdad5",
+              "on-surface-variant": "#44474d",
+              "on-error-container": "#93000a",
+              "primary-fixed-dim": "#b8c7e5",
+              "primary": "#05152b",
+              "on-tertiary-container": "#7b9887",
+              "surface-container-high": "#ebe8e3",
+              "secondary": "#77574d",
+              "on-surface": "#1c1c19",
+              "inverse-on-surface": "#f3f0eb",
+              "primary-fixed": "#d5e3ff",
+              "tertiary-fixed": "#ccead6",
+              "inverse-surface": "#31302d",
+              "outline": "#75777e",
+              "error": "#ba1a1a",
+              "surface-container": "#f0ede8",
+              "on-tertiary-fixed-variant": "#324c3e",
+              "surface-tint": "#505f79",
+              "tertiary-container": "#152f22",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#0c1c32",
+              "error-container": "#ffdad6",
+              "secondary-container": "#fed3c7",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#795950",
+              "outline-variant": "#c5c6ce",
+              "surface": "#fcf9f4",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#5d4037",
+              "primary-container": "#1b2a41",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#8291ad",
+              "on-primary-fixed-variant": "#394760",
+              "surface-bright": "#fcf9f4",
+              "surface-container-low": "#f6f3ee",
+              "on-secondary-fixed": "#2c160e",
+              "inverse-primary": "#b8c7e5",
+              "on-secondary": "#ffffff",
+              "on-background": "#1c1c19",
+              "surface-container-highest": "#e5e2dd",
+              "secondary-fixed-dim": "#e7bdb1",
+              "surface-variant": "#e5e2dd",
+              "tertiary": "#011a0f",
+              "on-tertiary-fixed": "#062014"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif", "serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .serif-text {
+            font-family: 'Noto Serif', serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-24">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky z-50 bg-[#fcf9f4] dark:bg-slate-950">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#05152b] dark:text-slate-100" data-icon="menu">menu</span>
+</div>
+<h1 class="font-headline font-bold text-[#05152b] dark:text-slate-100 text-2xl tracking-tight">The Private Ledger</h1>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile photo in luxury attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH3E_6czTejHsUKlUWgkZFYjIqAax1N_5-U05CFCjTgw3O7bLQ8bQR_NI-nO4KCno81wFveEduI2WKJXs5v3nsGNSAuk9YB3R_Snmv-bhikw8fjWJ-a9wStAiatU33PkkLWv6dut0Yn5QC6-lBSjKpanZspQmEllTJoAObTxTetbjiwg1FezVBs4ats19TbocjaqB10D_9wVUdyuJ-eQvlCAvgELQ08l6h2WaWSdnYMo3SWPqwkCHSDMLGyLlPlvzXx2ZFRzhR8B8"/>
+</div>
+</div>
+</header>
+<main class="max-w-md mx-auto px-6 pt-8 space-y-10">
+<!-- Hero Spending Summary -->
+<section class="space-y-2">
+<span class="font-label text-[10px] uppercase tracking-[0.2em] text-secondary">Current Statement</span>
+<div class="flex flex-col">
+<h2 class="font-headline text-5xl font-bold text-primary tracking-tighter">£4,850.00</h2>
+<div class="flex items-center gap-2 mt-2">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="trending_up">trending_up</span>
+<span class="font-label text-xs font-medium text-on-tertiary-container">12% vs. Last Month</span>
+</div>
+</div>
+</section>
+<!-- Budget Allocation (Asymmetric Progress Bars) -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h3 class="font-headline text-xl text-primary italic">Allocations</h3>
+<span class="font-label text-[10px] text-secondary underline underline-offset-4 opacity-60">Manage Limits</span>
+</div>
+<div class="space-y-8">
+<!-- Outerwear -->
+<div class="space-y-2">
+<div class="flex justify-between items-center font-label text-xs">
+<span class="font-semibold text-primary">Outerwear</span>
+<span class="text-secondary">£2,100 / £3,000</span>
+</div>
+<div class="h-[2px] w-full bg-outline-variant/20 overflow-hidden">
+<div class="h-full bg-primary w-[70%]"></div>
+</div>
+</div>
+<!-- Footwear -->
+<div class="space-y-2">
+<div class="flex justify-between items-center font-label text-xs">
+<span class="font-semibold text-primary">Footwear</span>
+<span class="text-secondary">£1,450 / £1,500</span>
+</div>
+<div class="h-[2px] w-full bg-outline-variant/20 overflow-hidden">
+<div class="h-full bg-secondary w-[96%]"></div>
+</div>
+</div>
+<!-- Accessories -->
+<div class="space-y-2">
+<div class="flex justify-between items-center font-label text-xs">
+<span class="font-semibold text-primary">Accessories</span>
+<span class="text-secondary">£300 / £2,000</span>
+</div>
+<div class="h-[2px] w-full bg-outline-variant/20 overflow-hidden">
+<div class="h-full bg-primary w-[15%]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Wishlist Gallery (Editorial Bento Style) -->
+<section class="space-y-6">
+<div class="flex justify-between items-center">
+<h3 class="font-headline text-xl text-primary italic">Wishlist</h3>
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 relative aspect-[16/10] overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Classic beige trench coat editorial photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA75aA-wKrdW2LSPVA8lMeZBSkkw0bnqKIg7JW2i_ywcwUY6_FRqGqESErWaPlh9z4ydIlGuhdHEEtKzYIjoaJCVYQFrRd-lrxJcIsLWBcxYfxSYr4DzfcoZSA_fyUu1qvv2gx1hYL3tI-GnMI96hXPYc6KgvPXjfu9yGKXmopaXZIofia6wsTmRG69dQQlgYE_kezjK_yjnicE57a3RYoSz9ZCQXau0qRT8aMNjfJIo-mpOwNcynSVDt_9OWfLxUMEJTiRPVEw4to"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<p class="font-label text-[10px] uppercase tracking-widest opacity-80">Heritage Collection</p>
+<p class="font-headline text-lg italic">Wool Trench Coat</p>
+</div>
+</div>
+<div class="bg-surface-container-low aspect-square p-4 flex flex-col justify-between">
+<span class="material-symbols-outlined text-secondary" data-icon="diamond">diamond</span>
+<div>
+<p class="font-label text-[10px] uppercase text-secondary">Accessories</p>
+<p class="font-body text-sm font-bold text-primary">Silk Scarf</p>
+<p class="font-body text-xs text-secondary mt-1">£340</p>
+</div>
+</div>
+<div class="relative aspect-square overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Luxury leather dress shoes on pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNKkjn954Q9XTJtmd-MReaWHuHiDFzlwiDl_o7-gPHlrCoseYJlnudnk0A21XUbH3wVU858l-ReEOi_czUxVwZL29QUQ8VAhgIXNDY0ohbmddPvb3VNxG6Vf3_Yz7C7Q4Xj7xGuWt90M_UYXXMDvapJezbaLM0USWaYFbr78zLxLy9kDfSaSAB1H8AfPwHt0dBSSXoaVbzoNCdJZGrnaoSIKqlJDOFrvhCUuCQAfnRYrIQ2BPt9VuUY2vP98AwcKCWKVlvZe96rmA"/>
+<div class="absolute top-2 right-2 bg-white/90 backdrop-blur px-2 py-1">
+<span class="font-label text-[10px] font-bold text-primary">£850</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Transaction History (Tonal Zebra Striping) -->
+<section class="space-y-6">
+<h3 class="font-headline text-xl text-primary italic">Recent Acquisitions</h3>
+<div class="space-y-1">
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center bg-surface-container text-primary">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+</div>
+<div>
+<p class="font-body text-sm font-bold text-primary">Savile Row Bespoke</p>
+<p class="font-label text-[10px] text-secondary">OCT 24, 2023</p>
+</div>
+</div>
+<span class="font-label text-sm font-semibold text-primary">-£1,200.00</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center bg-surface-container text-primary">
+<span class="material-symbols-outlined" data-icon="apparel">apparel</span>
+</div>
+<div>
+<p class="font-body text-sm font-bold text-primary">The Row</p>
+<p class="font-label text-[10px] text-secondary">OCT 21, 2023</p>
+</div>
+</div>
+<span class="font-label text-sm font-semibold text-primary">-£850.00</span>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center bg-surface-container text-primary">
+<span class="material-symbols-outlined" data-icon="steps">steps</span>
+</div>
+<div>
+<p class="font-body text-sm font-bold text-primary">Edward Green</p>
+<p class="font-label text-[10px] text-secondary">OCT 15, 2023</p>
+</div>
+</div>
+<span class="font-label text-sm font-semibold text-primary">-£650.00</span>
+</div>
+</div>
+</section>
+<!-- CTA Action -->
+<section class="pb-12 text-center">
+<button class="w-full bg-primary text-on-primary py-4 font-label text-[10px] uppercase tracking-[0.3em] hover:bg-primary-container transition-colors duration-300">
+                Log New Purchase
+            </button>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#fcf9f4]/80 dark:bg-slate-950/80 backdrop-blur-md border-t border-[#c5c6ce]/15 shadow-[0_-4px_40px_rgba(0,0,0,0.06)] flex justify-around items-center px-4 pb-6 pt-3">
+<div class="flex flex-col items-center justify-center text-[#05152b] dark:text-white bg-[#f0ede8] dark:bg-slate-800 rounded-md px-3 py-1 transition-opacity duration-150">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Ledger</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#77574d] dark:text-slate-500 opacity-70 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="style">style</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Budgets</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#77574d] dark:text-slate-500 opacity-70 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Wishlist</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#77574d] dark:text-slate-500 opacity-70 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</div>
+</nav>
+</body></html>
